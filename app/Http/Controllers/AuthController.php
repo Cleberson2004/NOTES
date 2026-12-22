@@ -73,6 +73,7 @@ class AuthController extends Controller
             //echo '<pre>';
             //print_r($users);
 
+            
     }
     public function logout(){
         //logout from the application
